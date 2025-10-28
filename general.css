@@ -1,0 +1,112 @@
+:root {
+  --color-primary: #ff0000;
+  --color-primary-light: #ff3333;
+  --color-primary-dark: #cc0000;
+
+  --color-grey-light-1: #faf9f9;
+  --color-grey-light-2: #f4f2f2;
+  --color-grey-light-3: #f0eeee;
+  --color-grey-light-4: #ccc;
+
+  --color-grey-dark-1: #333;
+  --color-grey-dark-2: #777;
+  --color-grey-dark-3: #999;
+
+  --font-family-1: 'Merriweather', serif;
+  --font-family-2: 'Inter', sans-serif;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 62.5%;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body {
+  font-family: var(--font-family-2);
+  color: var(--color-grey-dark-1);
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-x: hidden;
+  min-height: 100vh;
+  font-size: 1.6rem;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+img,
+picture,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+textarea,
+button,
+select {
+  font: inherit;
+}
+/* /////////////////////////////////////////// */
+.container {
+  max-width: 114rem;
+  margin: auto;
+}
+
+.heading-primary,
+.heading-secondary {
+  font-family: var(--font-family-1);
+  line-height: 1;
+  margin-bottom: 2rem;
+}
+
+.heading-primary {
+  font-size: 5rem;
+  line-height: 1.2;
+
+  letter-spacing: 1.5px;
+}
+.heading-secondary {
+  font-size: 4rem;
+}
+
+.subheading {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.btn:link,
+.btn:visited {
+  font-size: 1.8rem;
+  cursor: pointer;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+
+  color: var(--color-grey-light-1);
+  background-color: var(--color-primary);
+
+  transition: all 0.5s;
+}
+
+.btn:hover,
+.btn:active {
+  background-color: var(--color-primary-dark);
+}
+
+.mb-big {
+  margin-bottom: 7rem;
+}
